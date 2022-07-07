@@ -10,3 +10,6 @@
 [submodule "lib/solenv"]
 	path = lib/solenv
 	url = https://github.com/memester-xyz/solenv
+[submodule "lib/surl"]
+	path = lib/surl
+	url = https://github.com/memester-xyz/surl
