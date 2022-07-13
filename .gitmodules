@@ -13,3 +13,6 @@
 [submodule "lib/surl"]
 	path = lib/surl
 	url = https://github.com/memester-xyz/surl
+[submodule "lib/xchain"]
+	path = lib/xchain
+	url = https://github.com/zobront/xchain
