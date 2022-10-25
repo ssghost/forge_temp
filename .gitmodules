@@ -16,3 +16,6 @@
 [submodule "lib/xchain"]
 	path = lib/xchain
 	url = https://github.com/zobront/xchain
+[submodule "lib/solbase"]
+	path = lib/solbase
+	url = https://github.com/Sol-DAO/solbase
