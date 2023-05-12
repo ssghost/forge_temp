@@ -19,3 +19,6 @@
 [submodule "lib/solbase"]
 	path = lib/solbase
 	url = https://github.com/Sol-DAO/solbase
+[submodule "lib/brokentoken"]
+	path = lib/brokentoken
+	url = https://github.com/zeroknots/brokentoken
