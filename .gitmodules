@@ -22,3 +22,6 @@
 [submodule "lib/brokentoken"]
 	path = lib/brokentoken
 	url = https://github.com/zeroknots/brokentoken
+[submodule "lib/solc-json-parser"]
+	path = lib/solc-json-parser
+	url = https://github.com/ssghost/solc-json-parser
