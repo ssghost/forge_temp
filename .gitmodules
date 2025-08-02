@@ -22,3 +22,6 @@
 [submodule "lib/solc-json-parser"]
 	path = lib/solc-json-parser
 	url = https://github.com/ssghost/solc-json-parser
+[submodule "lib/forge-std"]
+	path = lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
